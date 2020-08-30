@@ -1,5 +1,3 @@
-# Example Walkthrough
-
 To demonstrate how to use some of Outquote's features, I'm going to walk you through how to make the example image below.
 
 ![](https://raw.githubusercontent.com/sunrisemvmtnyc/outquote/master/social-card.png)
