@@ -6,7 +6,7 @@ To demonstrate how to use some of Outquote's features, I'm going to walk you thr
 
 Open up [Outquote](https://sunrisemvmtnyc.github.io/outquote/). We're going to start with the text and then move on to styling.
 
-## Text
+## Content
 
 Copy and paste the following text into the "Quote Text" box:
 > Welcome to our quote tool! This can be used for posts on various social media platforms. It has style guide-compliant options like standard fonts and colors as well as gradients, sunrays, and a list of great Sunrise photos to use in the background.
