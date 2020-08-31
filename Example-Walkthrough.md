@@ -21,7 +21,7 @@ There are three categories of options: Formatting, Style, and Elements. Generall
 
 We're going to use all of the options in Formatting. Use the first dropdown to select "Twitter/Facebook". This will give us a graphic that is wider than it is tall.
 
-Check the three boxes below the dropdown. The first centers the text. The second will move the default attribution title text below the "Sunrise NYC" text. The last one will move the logo from the center to be in the top right corner, offsetting the border.
+Check the three boxes below the dropdown (the second and third will be checked by default). The first centers the text. The second ensures the attribution title text is below the "Sunrise NYC" text. The last one means the logo will be in the top right corner of the graphic, offsetting the border, rather than in the center.
 
 ### Style
 
