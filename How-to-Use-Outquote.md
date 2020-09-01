@@ -18,6 +18,8 @@ This subtext displays either underneath or beside the attribution, depending on 
 
 # Options
 
+Outquote's options are split into three categories, roughly divided by layout, backgrounds and colors, and including or excluding elements.
+
 ## Formatting
 
 These options are for the sizing and general layout of the graphic.
@@ -52,6 +54,8 @@ Setting the logo into the border will put it in the top right corner with its to
 | ![](https://raw.githubusercontent.com/sunrisemvmtnyc/outquote/master/examples/inset-logo.png) | ![](https://raw.githubusercontent.com/sunrisemvmtnyc/outquote/master/examples/not-inset-logo.png) |
 
 ## Style
+
+These options are for color schemes and backgrounds.
 
 ### Background color dropdown
 
@@ -96,6 +100,8 @@ Generally speaking, if you're using a color scheme with a darker foreground text
 There are 27 background photos to choose from, curated by Sunrise's design team to best represent the movement. Clicking on any image will set it as the background in the graphic. (You may need to scroll up to see this, depending on your screen size.) Be sure to pick a photo that leaves the text still readable. Switching between different blend modes can help as well.
 
 ## Elements
+
+These options are used to include or exclude specific parts of the graphic.
 
 ### Include attribution
 
