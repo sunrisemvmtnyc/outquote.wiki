@@ -39,9 +39,17 @@ This option centers the quote and attribution. If you don't have the logo inset 
 
 By default, this is checked, meaning that the attribution name will display above the attribution title. Unchecking the box will put both on one line with a pipe (`|`) between the name and title. Using split attribution is recommended for Instagram posts and stories, as those graphics are thinner. For Twitter/Facebook, attribution on one line will generally work fine.
 
+| Split Attribution | One Line Attribution |
+| ----------------- | -------------------- |
+| ![](https://raw.githubusercontent.com/sunrisemvmtnyc/outquote/master/examples/split-attribution.png) | ![](https://raw.githubusercontent.com/sunrisemvmtnyc/outquote/master/examples/not-split-attribution.png) |
+
 #### Set logo into border
 
 Setting the logo into the border will put it in the top right corner with its top edge aligned with the top border and its right edge aligned with the right-hand border. The border will break around the logo so there's no overlap. This box defaults to checked. If unchecked, the logo will either be centered (if "center text" is checked) or in the right corner with some space between it and the border.
+
+| Inset Logo | Not Inset |
+| ---------- | --------- |
+| ![](https://raw.githubusercontent.com/sunrisemvmtnyc/outquote/master/examples/inset-logo.png) | ![](https://raw.githubusercontent.com/sunrisemvmtnyc/outquote/master/examples/not-inset-logo.png) |
 
 ### Style
 
@@ -54,9 +62,17 @@ This dropdown has the following options:
 
 The background color also determines the foreground (border, text, and logo) color. For the Gray/Yellow option, the background is Sunrise's gray `#33342E` and the foreground is our yellow `#FFDE16`. The Orange/Purple Gradient background goes from `#8F0D56` (purple) to `#EF4C39` (red) to `#FD9014` (orange) and the foreground is `#E3EDDF`. The Yellow/Purple Gradient adds the Sunrise yellow at the bottom of the gradient and uses the gray as its foreground color. The default option is Gray/Yellow.
 
+| Gray/Yellow | Orange/Purple Gradient | Yellow/Purple Gradient |
+| ----------- | ---------------------- | ---------------------- |
+| ![](https://raw.githubusercontent.com/sunrisemvmtnyc/outquote/master/examples/inset-logo.png) | ![](https://raw.githubusercontent.com/sunrisemvmtnyc/outquote/master/examples/orange-purple.png) | ![](https://raw.githubusercontent.com/sunrisemvmtnyc/outquote/master/examples/yellow-purple.png) |
+
 #### Include sunrays
 
 Checking this box will add semi-transparent orange sunrays to the graphic. They originate at the bottom border and expand through the rest of the graphic. They will always be rendered above the background (and background photo, if applicable) but behind the border, text, and logo. By default, this box is unchecked.
+
+| No Sunrays | Sunrays |
+| ---------- | ------- |
+| ![](https://raw.githubusercontent.com/sunrisemvmtnyc/outquote/master/examples/yellow-purple.png) | ![](https://raw.githubusercontent.com/sunrisemvmtnyc/outquote/master/examples/sunrays.png) |
 
 #### Use background image
 
@@ -69,7 +85,11 @@ Blend mode refers to how the background photo and the background color/gradient 
 * Multiply (dark)
 * Hard light (light)
 
-Generally speaking, if you're using a color scheme with a darker foreground text (ex. Yellow/Purple Gradient), hard light will work best. For lighter text (ex. Orange/Purple Gradient), multiply will be better. It'll be different for every image, though, so it's a good idea to play around with them until you get the effect you want. The most important thing is to ensure that your text is easily readable.
+Generally speaking, if you're using a color scheme with a darker foreground text (ex. Yellow/Purple Gradient), hard light will work best. For lighter text (ex. Orange/Purple Gradient), multiply will be better. It'll be different for every image, though, so it's a good idea to play around with them until you get the effect you want. The most important thing is to ensure that your text is easily readable. As you can see in the example below, the hard light option is too light for this particular graphic, as the text is harder to read than with overlay or multiply.
+
+| Overlay (medium) | Multiply (dark) | Hard light (light) |
+| ---------------- | --------------- | ------------------ |
+| ![](https://raw.githubusercontent.com/sunrisemvmtnyc/outquote/master/examples/blend-overlay.png) | ![](https://raw.githubusercontent.com/sunrisemvmtnyc/outquote/master/examples/blend-multiply.png) | ![](https://raw.githubusercontent.com/sunrisemvmtnyc/outquote/master/examples/blend-hard-light.png) |
 
 #### Background image selector
 
