@@ -60,7 +60,7 @@ This dropdown has the following options:
 * Orange/Purple Gradient
 * Yellow/Purple Gradient
 
-The background color also determines the foreground (border, text, and logo) color. For the Gray/Yellow option, the background is Sunrise's gray `#33342E` and the foreground is our yellow `#FFDE16`. The Orange/Purple Gradient background goes from `#8F0D56` (purple) to `#EF4C39` (red) to `#FD9014` (orange) and the foreground is `#E3EDDF`. The Yellow/Purple Gradient adds the Sunrise yellow at the bottom of the gradient and uses the gray as its foreground color. The default option is Gray/Yellow.
+The background color also determines the foreground (border, text, and logo) color. For the Gray/Yellow option, the background is Sunrise's gray `#33342E` and the foreground is our yellow `#FFDE16`. The Orange/Purple Gradient background goes from `#8F0D56` (purple) to `#EF4C39` (red) to `#FD9014` (orange) and the foreground is `#E3EDDF` (greenish white). The Yellow/Purple Gradient adds the Sunrise yellow at the bottom of the gradient and uses the gray as its foreground color. The default option is Gray/Yellow.
 
 | Gray/Yellow | Orange/Purple Gradient | Yellow/Purple Gradient |
 | ----------- | ---------------------- | ---------------------- |
