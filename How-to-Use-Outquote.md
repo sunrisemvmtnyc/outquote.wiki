@@ -1,4 +1,4 @@
-This guide walks through all of Outquote's options and explains how to use them.
+This guide walks through all of Outquote's options and explains how to use them. For an example of how to use some of these features, check out the [example walkthrough](https://github.com/sunrisemvmtnyc/outquote/wiki/Example-Walkthrough).
 
 # Content
 
