@@ -46,20 +46,69 @@ Setting the logo into the border will put it in the top right corner with its to
 ### Style
 
 #### Background color dropdown
+
+This dropdown has the following options:
+* Gray/Yellow
+* Orange/Purple Gradient
+* Yellow/Purple Gradient
+
+The background color also determines the foreground (border, text, and logo) color. For the Gray/Yellow option, the background is Sunrise's gray `#33342E` and the foreground is our yellow `#FFDE16`. The Orange/Purple Gradient background goes from `#8F0D56` (purple) to `#EF4C39` (red) to `#FD9014` (orange) and the foreground is `#E3EDDF`. The Yellow/Purple Gradient adds the Sunrise yellow at the bottom of the gradient and uses the gray as its foreground color. The default option is Gray/Yellow.
+
 #### Include sunrays
+
+Checking this box will add semi-transparent orange sunrays to the graphic. They originate at the bottom border and expand through the rest of the graphic. They will always be rendered above the background (and background photo, if applicable) but behind the border, text, and logo. By default, this box is unchecked.
+
 #### Use background image
+
+Checking this box will allow you to add a background image, which you can select from the background image selector, which will open when you check the box. It is by default unchecked.
+
 #### Blend mode dropdown
+
+Blend mode refers to how the background photo and the background color/gradient are combined. This dropdown has three options:
+* Overlay (medium)
+* Multiply (dark)
+* Hard light (light)
+
+Generally speaking, if you're using a color scheme with a darker foreground text (ex. Yellow/Purple Gradient), hard light will work best. For lighter text (ex. Orange/Purple Gradient), multiply will be better. It'll be different for every image, though, so it's a good idea to play around with them until you get the effect you want. The most important thing is to ensure that your text is easily readable.
+
 #### Background image selector
+
+There are 27 background photos to choose from, curated by Sunrise's design team to best represent the movement. Clicking on any image will set it as the background in the graphic. (You may need to scroll up to see this, depending on your screen size.) Be sure to pick a photo that leaves the text still readable. Switching between different blend modes can help as well.
 
 ### Elements
 
 #### Include attribution
+
+By default, this is checked and both attribution lines (name and title) are included. If you uncheck it, both will be removed from the graphic.
+
 #### Include attribution title
+
+This box, when unchecked, will remove the attribution title but not the name. It's checked by default.
+
 #### Include logo
+
+The logo is included by default. Unchecking this box will remove it. If "set logo into border" is checked, the logo will be removed and the border will be completed so there's no empty space.
+
 #### Hub logo dropdown
+
+This dropdown has the following options:
+* National logo
+* NYC logo
+
+If you have the logo included, you can select which logo to use. This defaults to National's logo. If you're a hub with your own logo, please submit a [feature request](#requesting-features-and-reporting-issues) to get it added.
 
 ## Save
 
-## Requesting Features and Reporting Issues
+Clicking the save button will save your graphic to your default downloads folder. It will be called `quote.png`.
+
+## Suggesting Changes
 
 At the very bottom of the page, beneath the save button, are two links; the first is for requesting a feature and the second is for reporting a bug.
+
+### Feature Requests
+
+If you have an idea of something that Outquote should do that it doesn't already, submit a feature request! Clicking on the link will take you to a page with some fields and a template to fill out. Your name and email are optional, but if you include them I can follow up with you once I've reviewed the request. Please make sure to fill out the template in the "Details" section — it makes it a lot easier for me to understand the request.
+
+### Bug Reports
+
+If you find something that seems broken or is making it difficult to use Outquote, click on the second link and submit a bug report. This also has optional fields for your name and email. Similar as above, please fill out the template. Including if you're on desktop or mobile as well as what browser you're using is very important, as different devices and browsers often behave differently.
