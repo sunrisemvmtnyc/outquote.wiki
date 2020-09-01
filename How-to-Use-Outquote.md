@@ -121,7 +121,7 @@ This dropdown has the following options:
 * National logo
 * NYC logo
 
-If you have the logo included, you can select which logo to use. This defaults to National's logo. If you're a hub with your own logo, please submit a [feature request](#requesting-features-and-reporting-issues) to get it added.
+If you have the logo included, you can select which logo to use. This defaults to National's logo. If you're a hub with your own logo, please submit a [feature request](#suggesting-changes) to get it added.
 
 # Save
 
