@@ -60,15 +60,16 @@ These options are for color schemes and backgrounds.
 ### Background color dropdown
 
 This dropdown has the following options:
-* Gray/Yellow
 * Orange/Purple Gradient
 * Yellow/Purple Gradient
+* Yellow/Gray
+* Gray/Yellow
 
-The background color also determines the foreground (border, text, and logo) color. For the Gray/Yellow option, the background is Sunrise's gray `#33342E` and the foreground is our yellow `#FFDE16`. The Orange/Purple Gradient background goes from `#8F0D56` (purple) to `#EF4C39` (red) to `#FD9014` (orange) and the foreground is `#E3EDDF` (greenish white). The Yellow/Purple Gradient adds the Sunrise yellow at the bottom of the gradient and uses the gray as its foreground color. The default option is Gray/Yellow.
+The background color also determines the foreground (border, text, and logo) color. The Orange/Purple Gradient background goes from `#8F0D56` (purple) to `#EF4C39` (red) to `#FD9014` (orange) and the foreground is `#E3EDDF` (greenish white). The Yellow/Purple Gradient adds the Sunrise yellow at the bottom of the gradient and uses the gray as its foreground color. For the Yellow/Gray option, the background is Sunrise's yellow `#FFDE16` and the foreground is our gray `#33342E`. Gray/Yellow is the inverse of that. The default is Orange/Purple Gradient.
 
-| Gray/Yellow | Orange/Purple Gradient | Yellow/Purple Gradient |
-| ----------- | ---------------------- | ---------------------- |
-| ![](https://raw.githubusercontent.com/sunrisemvmtnyc/outquote/master/examples/inset-logo.png) | ![](https://raw.githubusercontent.com/sunrisemvmtnyc/outquote/master/examples/orange-purple.png) | ![](https://raw.githubusercontent.com/sunrisemvmtnyc/outquote/master/examples/yellow-purple.png) |
+| Orange/Purple Gradient | Yellow/Purple Gradient | Yellow/Gray | Gray/Yellow |
+| ---------------------- | ---------------------- | ----------- | ----------- |
+| ![](https://raw.githubusercontent.com/sunrisemvmtnyc/outquote/master/examples/orange-purple.png) | ![](https://raw.githubusercontent.com/sunrisemvmtnyc/outquote/master/examples/yellow-purple.png) | ![](https://raw.githubusercontent.com/sunrisemvmtnyc/outquote/master/examples/yellow.png) | ![](https://raw.githubusercontent.com/sunrisemvmtnyc/outquote/master/examples/inset-logo.png)
 
 ### Include sunrays
 
