@@ -6,7 +6,7 @@ The content section is where you enter the text to display in the graphic. You c
 
 ## Quote Text
 
-This is where the quote should go. The tool will automatically add quotation marks onto each end of the quote, so no need to do that yourself. You can add line breaks into your quote just by hitting return within the text box. It will also automatically wrap the text for you, so you only need to add line breaks if you want multiple paragraphs in your quote.
+This is where the quote should go. The tool will automatically add quotation marks onto each end of the quote, so no need to do that yourself. (Though this can be turned off; see [Show quotes](#show-quotes) below.) You can add line breaks into your quote just by hitting return within the text box. It will also automatically wrap the text for you, so you only need to add line breaks if you want multiple paragraphs in your quote.
 
 ## Quote Attribution
 
@@ -36,6 +36,10 @@ The different social media platforms have different aspect ratios that work best
 ### Center text
 
 This option centers the quote and attribution. If you don't have the logo inset into the border, it will also center the logo. The default is unchecked, meaning text will be left-aligned.
+
+### Show quotes
+
+This checkbox allows you to toggle the quotation marks that surround the quote text. By default it is checked and the quotes are included.
 
 ### Split attribution over two lines
 
